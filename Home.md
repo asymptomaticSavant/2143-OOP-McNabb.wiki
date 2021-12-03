@@ -34,7 +34,7 @@
         <p>
 
 
-        ```r
+        ```cpp
             bool myClass
             {
 	            return 1;        //one is a boolean value
@@ -58,7 +58,7 @@
         <p>
 
 
-        ```r
+        ```cpp
             bool myClass
             {
                 int classVariable = 1;
@@ -86,7 +86,7 @@
         <p>
 
 
-        ```r
+        ```cpp
             bool myClass
             {
                 myClass() //default constructor
@@ -121,7 +121,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	friend class mySecondClass;
@@ -152,7 +152,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	//...
@@ -177,7 +177,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
             public:
@@ -207,7 +207,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	int memberVariable = 1;
@@ -231,7 +231,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	int method()
@@ -270,7 +270,7 @@
                 <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	//...
@@ -305,7 +305,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
             //...
@@ -336,7 +336,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	int method()
@@ -375,7 +375,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	public:
@@ -399,7 +399,7 @@
        <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	static int staticVariable  = 1;
@@ -423,7 +423,7 @@
                 <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	virtual int method()
