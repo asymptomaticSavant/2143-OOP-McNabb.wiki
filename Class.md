@@ -9,7 +9,7 @@
         <p>
 
 
-        ```r
+        ```cpp
             bool myClass
             {
 	            return 1;        //one is a boolean value
