@@ -3,9 +3,8 @@
        
         - There are arguments that this breaks OOP; ignore them.
 
+        <details><summary>CODE</summary>
         <p>
-
-
         ```cpp
         bool myClass
         {
