@@ -1,4 +1,3 @@
-   > **Class Variable**
         - A variable/data member that's declared in a class, at a class level (aka, not in a smaller scope such as a for-loop).
  
         - Can be at a private, public, or protected level of access.
@@ -8,18 +7,17 @@
 
         - Also known as class members or class instances.
        
-        <details><summary>CODE</summary>
-        <p>
+<details><summary>CODE</summary>
+<p>
 
-
-        ```cpp
+```cpp
             bool myClass
             {
                 int classVariable = 1;
 
 	            return 1;
             };
-        ```
+```
 
-        </p>
-        </details>
+</p>
+</details>
