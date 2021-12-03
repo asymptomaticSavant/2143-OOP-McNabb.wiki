@@ -4,7 +4,7 @@
 <details><summary>CODE</summary>
 <p>
 
-        ```cpp
+```cpp
         bool myClass
         {
         	static int staticVariable  = 1;
@@ -12,7 +12,7 @@
         	return 1;  
         };
 
-        ```
+```
 
 </p>
 </details>
