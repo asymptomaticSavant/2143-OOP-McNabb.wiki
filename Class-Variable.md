@@ -7,7 +7,8 @@
         variable would remain the same.
 
         - Also known as class members or class instances.
-                <details><summary>CODE</summary>
+       
+        <details><summary>CODE</summary>
         <p>
 
 
