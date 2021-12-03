@@ -1,6 +1,7 @@
    > **Member Variable**
         - A variable declared/instantiated and defined in a class.
 
+        <details><summary>CODE</summary>
         <p>
 
 
