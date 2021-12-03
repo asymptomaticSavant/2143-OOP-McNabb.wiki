@@ -3,9 +3,8 @@
  
         - There can be multiple overloaded constructors. The 'default' constructor with no parameters runs automatically, others will run upon being supplied with the proper parameters when the class is declared as an object.
 
-        <p>
-
-
+       <details><summary>CODE</summary> 
+       <p>
         ```cpp
             bool myClass
             {
