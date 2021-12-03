@@ -1,4 +1,3 @@
- > **Method**
         - Also known as a function, an individual code block in a class that is meant to be called upon to execute a specific function (non-code/general definition) or return a specific value.
 
         - The first part of a function is labeling it's return value, which can be either 'void', or a variable type such as bool or int. This specifies what the function returns when called-- either nothing or the given variable type respectively.
@@ -7,10 +6,10 @@
  
         - See overloading; it's an important aspect. Also see constructor, a special type of method.
 
-        <details><summary>CODE</summary>
-        <p>
+<details><summary>CODE</summary>
+<p>
 
-        ```cpp
+```cpp
         bool myClass
         {
         	int method()
@@ -36,7 +35,7 @@
             return 0;
         }
 
-        ```
+```
 
-        </p>
-        </details>
+</p>
+</details>
