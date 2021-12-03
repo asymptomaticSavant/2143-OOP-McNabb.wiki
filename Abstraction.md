@@ -1,4 +1,3 @@
-    > **Abstraction**
         - One of the main concepts behind object-orientated programming. Refers to the design concept and ideology of hiding inner-workings of code and exposing only essential details; a matter of making a simplified exterior.
  
         - Often confuse-able with Encapsulation, and to be sure, the difference is blurry.
