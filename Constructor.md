@@ -4,6 +4,7 @@
 
 <details><summary>CODE</summary> 
 <p>
+
 ```cpp
             bool myClass
             {
