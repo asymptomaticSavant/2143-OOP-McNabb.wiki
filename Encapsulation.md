@@ -13,7 +13,7 @@
         <p>
 
 
-        ```r
+        ```cpp
         bool myClass
         {
         	friend class mySecondClass;
