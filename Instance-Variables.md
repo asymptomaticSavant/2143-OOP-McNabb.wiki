@@ -1,9 +1,8 @@
   > **Instance Variable**
-        - A member variable that has a separate instance (copy) for every seperate object of the class it exists within.
+        - A member variable that has a separate instance (copy) for every separate object of the class it exists within.
 
+        <details><summary>CODE</summary>
         <p>
-
-
         ```cpp
         bool myClass
         {
