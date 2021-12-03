@@ -1,4 +1,3 @@
-    > **Composition**
         - A way of structuring code, most easily defined in contrast to inheritance, another way to structure code.
         Objects and classes can be composed of other objects and classes; often described as a has-a relationship, where inheritance would be defined as a is-a relationship.
  
