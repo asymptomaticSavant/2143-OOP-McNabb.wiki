@@ -11,7 +11,7 @@
         <p>
 
 
-        ```r
+        ```cpp
             bool myClass
             {
                 int classVariable = 1;
